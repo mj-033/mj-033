@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there, I'm MJ 👋
+
 
 <!--
 **mj-033/mj-033** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
